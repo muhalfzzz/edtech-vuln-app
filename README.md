@@ -1,14 +1,13 @@
 # 🎓 EduExam — Sistem Ujian Online
 
 Aplikasi web untuk ujian online yang dibangun menggunakan **PHP native** dan **MySQL**.  
-Project ini disiapkan sebagai **aplikasi latihan security testing (vulnerable app)**.
+Project ini disiapkan sebagai **aplikasi security testing (vulnerable app)**.
 
 ## 🚀 Quick Start (Docker)
 
 Jalankan perintah berikut:
-
-cd edtech-vuln-app  
-docker-compose up -d --build
+1. cd edtech-vuln-app  
+2. docker-compose up -d --build
 
 ## 🌐 Akses Aplikasi
 
